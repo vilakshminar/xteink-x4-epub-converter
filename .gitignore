@@ -1,0 +1,21 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Book files never go in this repo (Tadoku books are CC BY-NC-ND 4.0).
+*.pdf
+*.PDF
+*.epub
+*.xtc
+*.zip
+
+# Default working folders for the Tadoku converter
+input/
+output/
+pdfs/
+epub/
+_needs-reading/
+report.txt
+transcripts/
+fixes.json

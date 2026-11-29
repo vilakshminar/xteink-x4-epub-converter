@@ -1,0 +1,14 @@
+{
+  "name": "xteink-x4-epub-converter",
+  "description": "Claude Code plugin: Tadoku PDFs to furigana EPUBs for the Xteink X4 Pro.",
+  "owner": {
+    "name": "vilakshminar"
+  },
+  "plugins": [
+    {
+      "name": "xteink-x4-epub-converter",
+      "source": "./",
+      "description": "Convert Tadoku graded-reader PDFs into reflowable EPUBs that keep furigana as ruby, sized for the Xteink X4 Pro."
+    }
+  ]
+}

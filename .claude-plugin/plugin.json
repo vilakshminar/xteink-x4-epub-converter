@@ -1,0 +1,9 @@
+{
+  "name": "xteink-x4-epub-converter",
+  "version": "0.1.0",
+  "description": "Convert Tadoku graded-reader PDFs into reflowable EPUBs that keep furigana as ruby, sized for the Xteink X4 Pro.",
+  "author": { "name": "vilakshminar" },
+  "repository": "https://github.com/vilakshminar/xteink-x4-epub-converter",
+  "license": "Apache-2.0",
+  "keywords": ["tadoku", "japanese", "furigana", "epub", "xteink"]
+}

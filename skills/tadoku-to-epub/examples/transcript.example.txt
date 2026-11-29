@@ -1,0 +1,12 @@
+# Dummy example of the transcript format (not a real Tadoku book).
+# Save a real one as <slug>.txt in your own transcripts folder, outside this repo.
+title: 小[ちい]さい　猫[ねこ]
+---
+猫[ねこ]が　いる。
+小[ちい]さい　猫[ねこ]。
+---
+{バス|ばす}に　乗[の]る。
+---
+猫[ねこ]は　どこ？
+credits:
+作：（作者名）
