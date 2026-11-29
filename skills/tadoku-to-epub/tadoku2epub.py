@@ -269,9 +269,12 @@ def build_page(lines, report, pno):
                 if is_katakana(ch): return "t"
                 if ch.isascii() and ch.isalpha(): return "l"
                 if ch.isdigit(): return "n"
+                if ch in "～〜": return "w"  # wave dash inside a word (ファ～ア): neutral, never extends a word
                 return "o"
             eligible = lambda ch: cls(ch) != "o"
-            uc = {cls(B["chars"][i]["c"]) for i in under}
+            uc = {cls(B["chars"][i]["c"]) for i in under} - {"w"}
+            if uc == {"k"}:  # a long reading over a kanji must not swallow a ～ beside it (承～)
+                under = [i for i in under if cls(B["chars"][i]["c"]) != "w"]
             assignments = []  # list of (base index list, reading)
             if uc in ({"k"}, {"t"}, {"l"}, {"n"}):
                 assignments.append((under, reading))
@@ -481,7 +484,7 @@ def book_from_pdf(doc, fix):
     if p0:
         title_para = max(p0, key=lambda p: p["size"])
         title_html, title = title_para["html"], title_para["bare"]
-        byline = [p["html"] for p in p0 if p is not title_para]
+        byline = [p["html"] for p in p0 if p is not title_para and p["bare"].strip() not in drop]
     else:
         title_html = title = ""
         byline = []
